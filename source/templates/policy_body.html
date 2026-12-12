@@ -1,0 +1,32 @@
+<section class="titleband"><div class="titleband-in">
+<div>
+<h1>{{title}}</h1>
+<p class="lede">{{summary}}</p>
+</div>
+<dl class="control" aria-label="Document control">
+<dt>Policy ID</dt><dd>{{id}}</dd>
+<dt>Version</dt><dd>{{version}} ({{status}})</dd>
+<dt>Effective</dt><dd>{{effective}}</dd>
+<dt>Next review</dt><dd>{{next_review}}</dd>
+<dt>Owner</dt><dd>{{owner}}</dd>
+<dt>Approved by</dt><dd>{{approver}}</dd>
+<dt>Short link</dt><dd><span class="shortlink"><code>go.pentaminds.in/policy-{{acr}}</code><button type="button" class="copy" data-copy="{{go_host}}/policy-{{acr}}">Copy link</button></span></dd>
+</dl>
+</div></section>
+<main id="main" class="wrap">
+<nav class="toc" aria-label="Contents">
+<h2>Contents</h2>
+<ol>{{toc}}</ol>
+<a class="back" href="/">All policies</a>
+</nav>
+<article class="doc">
+<div class="actions"><button type="button" class="btn" data-print="1">Print or save as PDF</button></div>
+<div class="in-short">{{in_short}}</div>
+{{content}}
+<div class="docfoot">
+<p><strong>{{title}}</strong>, {{id}}, version {{version}}, effective {{effective}}.</p>
+<p>Permanent address: <a href="{{canonical}}">{{canonical}}</a></p>
+<p>Questions or complaints about this policy: <a href="mailto:{{contact_email}}?subject={{subject_enc}}">{{contact_email}}</a></p>
+</div>
+</article>
+</main>

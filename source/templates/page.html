@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title_tag}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#062858">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/policy.css">
+<meta property="og:title" content="{{title_tag}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{canonical}}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="masthead-in">
+<a class="wordmark" href="/" aria-label="Penta Minds Research Council policies, home">PENTA MINDS<span>RESEARCH COUNCIL</span></a>
+<nav aria-label="Main">
+<a href="{{main_site}}">Council website</a>
+<a href="/"{{nav_home}}>All policies</a>
+<a href="/contact/"{{nav_contact}}>Contact and complaints</a>
+<a href="/changelog/"{{nav_changelog}}>Version history</a>
+</nav></div></header>
+{{body}}
+<footer class="site">
+<div class="site-in">
+<div><h2>Policies</h2><ul>{{footer_links}}</ul></div>
+<div><h2>Help</h2><ul>
+<li><a href="/contact/">Contact and complaints</a></li>
+<li><a href="/changelog/">Version history</a></li>
+<li><a href="{{go_host}}/policy">Short link: go.pentaminds.in/policy</a></li>
+<li><a href="/.well-known/security.txt">Report a security issue</a></li>
+</ul></div>
+<div><h2>{{org_name}}</h2><p>A council for research on technologies of all kinds. Questions about any policy: <a href="mailto:{{contact_email}}">{{contact_email}}</a></p></div>
+</div>
+<div class="legal">This site sets no cookies and uses no analytics or third-party scripts. &copy; {{year}} {{org_name}}.</div>
+</footer>
+<script src="/assets/policy.js" defer></script>
+</body>
+</html>
