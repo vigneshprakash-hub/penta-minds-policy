@@ -1,0 +1,24 @@
+{
+  "org_name": "Penta Minds Research Council",
+  "org_short": "PMRC",
+  "main_site": "https://www.pentaminds.in/",
+  "policy_host": "https://policy.pentaminds.in",
+  "go_host": "https://go.pentaminds.in",
+  "contact_email": "writeus@pentaminds.in",
+  "version": "1.0",
+  "effective_iso": "2026-12-15",
+  "effective_human": "15 December 2026",
+  "next_review_human": "15 December 2027",
+  "suite_status": "In force",
+  "approver": "Board of Directors",
+  "about_note": "The Penta Minds Research Council (PMRC, the Council) is a council for research on technologies of all kinds. It has no fixed focus on any single technology. Artificial intelligence receives much of its current attention only because it is the most prominent emerging technology at present, and this policy applies in the same way to every field the Council works in.",
+  "policies": [
+    {"n": "01", "id": "PMRC-POL-01", "slug": "code-of-conduct", "acr": "coc", "aliases": ["conduct"], "title": "Code of Conduct", "summary": "How everyone who takes part in Council work is expected to behave, and how concerns are raised and handled.", "audience": "Members, volunteers, contributors, partners and guests", "owner": "Executive Director"},
+    {"n": "02", "id": "PMRC-POL-02", "slug": "terms", "acr": "tc", "aliases": ["terms"], "title": "Terms and Conditions", "summary": "The conditions for using Council websites, platforms and public resources.", "audience": "Everyone who uses a Council website or platform", "owner": "Managing Director"},
+    {"n": "03", "id": "PMRC-POL-03", "slug": "privacy", "acr": "pp", "aliases": ["privacy"], "title": "Privacy Policy", "summary": "What personal data the Council collects, why, how it is protected, and the rights you have.", "audience": "Everyone whose personal data the Council handles", "owner": "Data Protection Lead"},
+    {"n": "04", "id": "PMRC-POL-04", "slug": "data-protection", "acr": "dpp", "aliases": ["data-protection"], "title": "Data Protection Policy", "summary": "The internal rules that keep the Privacy Policy promises: access, handling, vendors, incidents and rights requests.", "audience": "Council personnel and service providers who handle personal data", "owner": "Data Protection Lead"},
+    {"n": "05", "id": "PMRC-POL-05", "slug": "research-outreach", "acr": "rop", "aliases": ["research", "outreach"], "title": "Research and Outreach Policy", "summary": "Ethics, consent, integrity, authorship and public communication in Council research and outreach.", "audience": "Researchers, outreach teams, community chapters and collaborators", "owner": "Head of Research"},
+    {"n": "06", "id": "PMRC-POL-06", "slug": "brand", "acr": "bp", "aliases": ["brand"], "title": "Brand Policy", "summary": "How the Council name, logo and visual identity may be used, and how permission and consent work.", "audience": "Members, partners, institutions, media and the public", "owner": "Head of Outreach"},
+    {"n": "07", "id": "PMRC-POL-07", "slug": "cookies", "acr": "cp", "aliases": ["cookies"], "title": "Cookies Policy", "summary": "Which cookies and similar technologies Council sites use, and how you control them.", "audience": "Visitors to Council websites", "owner": "Infrastructure Division"}
+  ]
+}
